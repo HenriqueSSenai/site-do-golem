@@ -1,0 +1,39 @@
+body{
+    background: linear-gradient(to right,
+     rgb(45, 187, 243),
+     rgb(23, 181, 238),
+     rgb(13, 159, 244),
+     rgb(6, 90, 208));
+     
+    color:white;
+    text-align: center;
+    font-size: 24px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    margin-right: 16px;
+}
+
+a:hover{
+    background-color: rgba(146, 210, 255, 0.925);
+    padding: 4px 0px;    
+    border-radius: 8px;
+}
+.map iframe{
+    height: 300px;
+    width: 300px;
+    border: solid 1px white;
+    border-radius: 8px;
+    
+}
+iframe{
+    border: solid 8px black;
+    border-radius: 10px;
+}
+img{
+    border-radius: 25px;
+    border: solid 4px black;
+    border-bottom: 10px;
+}
